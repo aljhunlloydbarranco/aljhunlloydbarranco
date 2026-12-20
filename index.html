@@ -78,7 +78,7 @@ p,li,dd{text-wrap:pretty} h1,h2,h3{text-wrap:balance}
 /* Hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:40px 40px 0;min-height:700px;max-width:1360px;margin:0 auto}
-.rays{position:absolute;inset:-20% -10% 0 30%;background:repeating-conic-gradient(from 0deg at 62% 48%,var(--rays) 0 2deg,transparent 2deg 9deg);pointer-events:none}
+.rays{position:absolute;inset:0;background:url(images/bg-science.svg) 0 0/520px 520px,url(images/bg-gis.svg) center/cover no-repeat;opacity:.38;pointer-events:none;-webkit-mask:linear-gradient(90deg,rgba(0,0,0,.25) 0 32%,#000 60%);mask:linear-gradient(90deg,rgba(0,0,0,.25) 0 32%,#000 60%)}[data-theme="day"] .rays{opacity:.5;filter:brightness(.45) saturate(1.4)}@media(max-width:760px){.rays{background-size:360px 360px,cover;opacity:.3;-webkit-mask:none;mask:none}}
 .watermark{position:absolute;right:-10px;top:10px;writing-mode:vertical-rl;text-orientation:upright;font:400 150px/1 'Baybayin';color:transparent;-webkit-text-stroke:1px var(--grid);pointer-events:none;user-select:none}
 .floor{position:absolute;left:0;right:0;bottom:44px;height:170px;background:linear-gradient(var(--bg),transparent 30%),repeating-linear-gradient(90deg,var(--grid) 0 1px,transparent 1px 80px),repeating-linear-gradient(0deg,var(--grid) 0 1px,transparent 1px 26px);transform:perspective(320px) rotateX(55deg);transform-origin:bottom;pointer-events:none}
 .hero-text{position:relative;z-index:2;padding-top:40px}
@@ -290,7 +290,7 @@ footer.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
   .to-top{right:14px;bottom:14px}
   .thesis{padding:22px 20px}
 }
-@media print{.bar,.to-top,.overlay,form.msg,.tabs,.filters,.explainer,.rays,.floor,.watermark,.sun{display:none!important}[role="tabpanel"][hidden]{display:block!important}body{background:#fff;color:#000}}
+@media print{.bar,.to-top,.overlay,form.msg,.tabs,.filters,.explainer,.floor,.watermark,.sun{display:none!important}[role="tabpanel"][hidden]{display:block!important}body{background:#fff;color:#000}}
 </style>
 </head>
 <body class="boot">
